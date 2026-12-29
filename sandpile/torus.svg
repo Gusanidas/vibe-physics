@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="402" viewBox="0 0 800 402" role="img" aria-labelledby="title desc">
+<title id="title">Stored grains above the bulk value</title><desc id="desc">Eight estimates of total height minus 25/8 times area and two fitted curves.</desc>
+<rect width="800" height="402" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="24.00" y="33.00" text-anchor="start" font-size="22" fill="#132e43" font-weight="700">Stored grains above the bulk value</text>
+<text x="420.00" y="383.00" text-anchor="middle" font-size="18" fill="#405b70" font-weight="400">Width w of the w by 2w torus (log scale)</text>
+<path d="M86.00 308.52 L754.00 308.52" fill="none" stroke="#cddce3" stroke-width="1" stroke-linejoin="round"/>
+<text x="73.00" y="313.52" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">−0.3</text>
+<path d="M86.00 274.08 L754.00 274.08" fill="none" stroke="#cddce3" stroke-width="1" stroke-linejoin="round"/>
+<text x="73.00" y="279.08" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">−0.15</text>
+<path d="M86.00 239.64 L754.00 239.64" fill="none" stroke="#405b70" stroke-width="1" stroke-linejoin="round"/>
+<text x="73.00" y="244.64" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">0</text>
+<path d="M86.00 205.20 L754.00 205.20" fill="none" stroke="#cddce3" stroke-width="1" stroke-linejoin="round"/>
+<text x="73.00" y="210.20" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">0.15</text>
+<path d="M86.00 170.77 L754.00 170.77" fill="none" stroke="#cddce3" stroke-width="1" stroke-linejoin="round"/>
+<text x="73.00" y="175.77" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">0.3</text>
+<path d="M86.00 136.33 L754.00 136.33" fill="none" stroke="#cddce3" stroke-width="1" stroke-linejoin="round"/>
+<text x="73.00" y="141.33" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">0.45</text>
+<path d="M86.00 101.89 L754.00 101.89" fill="none" stroke="#cddce3" stroke-width="1" stroke-linejoin="round"/>
+<text x="73.00" y="106.89" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">0.6</text>
+<path d="M86.00 321.00 L86.00 327.00" fill="none" stroke="#405b70" stroke-width="1" stroke-linejoin="round"/>
+<text x="86.00" y="348.00" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">16</text>
+<path d="M237.16 321.00 L237.16 327.00" fill="none" stroke="#405b70" stroke-width="1" stroke-linejoin="round"/>
+<text x="237.16" y="348.00" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">24</text>
+<path d="M344.42 321.00 L344.42 327.00" fill="none" stroke="#405b70" stroke-width="1" stroke-linejoin="round"/>
+<text x="344.42" y="348.00" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">32</text>
+<path d="M427.61 321.00 L427.61 327.00" fill="none" stroke="#405b70" stroke-width="1" stroke-linejoin="round"/>
+<text x="427.61" y="348.00" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">40</text>
+<path d="M495.58 321.00 L495.58 327.00" fill="none" stroke="#405b70" stroke-width="1" stroke-linejoin="round"/>
+<text x="495.58" y="348.00" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">48</text>
+<path d="M602.84 321.00 L602.84 327.00" fill="none" stroke="#405b70" stroke-width="1" stroke-linejoin="round"/>
+<text x="602.84" y="348.00" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">64</text>
+<path d="M686.03 321.00 L686.03 327.00" fill="none" stroke="#405b70" stroke-width="1" stroke-linejoin="round"/>
+<text x="686.03" y="348.00" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">80</text>
+<path d="M754.00 321.00 L754.00 327.00" fill="none" stroke="#405b70" stroke-width="1" stroke-linejoin="round"/>
+<text x="754.00" y="348.00" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">96</text>
+<path d="M86.00 63.00 L116.00 63.00" fill="none" stroke="#132e43" stroke-width="3" stroke-linejoin="round"/>
+<text x="125.00" y="69.00" text-anchor="start" font-size="17" fill="#132e43" font-weight="600">Tree samples</text>
+<path d="M298.00 63.00 L328.00 63.00" fill="none" stroke="#006c68" stroke-width="3" stroke-linejoin="round"/>
+<text x="337.00" y="69.00" text-anchor="start" font-size="17" fill="#006c68" font-weight="600">Log fit</text>
+<path d="M484.00 63.00 L514.00 63.00" fill="none" stroke="#ad4318" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<text x="523.00" y="69.00" text-anchor="start" font-size="17" fill="#ad4318" font-weight="600">Log fit with 1/w²</text>
+<path d="M86.00 111.91 L108.60 118.56 L129.91 124.83 L150.07 130.76 L169.19 136.39 L187.38 141.74 L204.73 146.85 L221.30 151.72 L237.16 156.39 L252.38 160.87 L267.01 165.17 L281.08 169.31 L294.63 173.30 L307.72 177.15 L320.36 180.87 L332.58 184.47 L344.42 187.95 L355.89 191.33 L367.02 194.61 L377.83 197.79 L388.33 200.88 L398.54 203.88 L408.49 206.81 L418.17 209.66 L427.61 212.44 L436.82 215.15 L445.80 217.79 L454.57 220.37 L463.14 222.89 L471.52 225.36 L479.72 227.77 L487.73 230.13 L495.58 232.44 L503.27 234.70 L510.80 236.92 L518.18 239.09 L525.42 241.22 L532.53 243.31 L539.49 245.36 L546.33 247.38 L553.05 249.35 L559.65 251.29 L566.14 253.20 L572.51 255.08 L578.77 256.92 L584.94 258.74 L591.00 260.52 L596.96 262.27 L602.84 264.00 L608.62 265.70 L614.31 267.38 L619.91 269.03 L625.44 270.65 L630.88 272.26 L636.24 273.83 L641.53 275.39 L646.75 276.93 L651.89 278.44 L656.96 279.93 L661.97 281.40 L666.90 282.86 L671.78 284.29 L676.59 285.71 L681.34 287.10 L686.03 288.48 L690.66 289.85 L695.23 291.19 L699.75 292.52 L704.22 293.84 L708.63 295.14 L712.99 296.42 L717.30 297.69 L721.56 298.94 L725.77 300.18 L729.94 301.41 L734.06 302.62 L738.13 303.82 L742.16 305.00 L746.15 306.18 L750.10 307.34 L754.00 308.49" fill="none" stroke="#006c68" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M86.00 111.65 L108.60 118.53 L129.91 124.97 L150.07 131.03 L169.19 136.75 L187.38 142.16 L204.73 147.31 L221.30 152.22 L237.16 156.90 L252.38 161.38 L267.01 165.67 L281.08 169.80 L294.63 173.77 L307.72 177.59 L320.36 181.28 L332.58 184.84 L344.42 188.29 L355.89 191.62 L367.02 194.86 L377.83 197.99 L388.33 201.04 L398.54 204.00 L408.49 206.88 L418.17 209.68 L427.61 212.42 L436.82 215.08 L445.80 217.67 L454.57 220.21 L463.14 222.68 L471.52 225.10 L479.72 227.47 L487.73 229.78 L495.58 232.04 L503.27 234.26 L510.80 236.43 L518.18 238.56 L525.42 240.64 L532.53 242.69 L539.49 244.69 L546.33 246.66 L553.05 248.60 L559.65 250.50 L566.14 252.36 L572.51 254.19 L578.77 256.00 L584.94 257.77 L591.00 259.51 L596.96 261.22 L602.84 262.91 L608.62 264.57 L614.31 266.21 L619.91 267.82 L625.44 269.41 L630.88 270.97 L636.24 272.51 L641.53 274.03 L646.75 275.53 L651.89 277.00 L656.96 278.46 L661.97 279.90 L666.90 281.31 L671.78 282.71 L676.59 284.09 L681.34 285.46 L686.03 286.80 L690.66 288.13 L695.23 289.44 L699.75 290.74 L704.22 292.02 L708.63 293.29 L712.99 294.54 L717.30 295.77 L721.56 297.00 L725.77 298.20 L729.94 299.40 L734.06 300.58 L738.13 301.75 L742.16 302.90 L746.15 304.05 L750.10 305.18 L754.00 306.30" fill="none" stroke="#ad4318" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<path d="M86.00 111.99 L86.00 111.30" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M81.00 111.99 L91.00 111.99" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M81.00 111.30 L91.00 111.30" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M86.00 111.65" fill="none" stroke="#132e43" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="86.00" cy="111.65" r="5" fill="#132e43" stroke="#f7fafb" stroke-width="1.2"/>
+<path d="M237.16 157.45 L237.16 156.53" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M232.16 157.45 L242.16 157.45" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M232.16 156.53 L242.16 156.53" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M237.16 156.99" fill="none" stroke="#132e43" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="237.16" cy="156.99" r="5" fill="#132e43" stroke="#f7fafb" stroke-width="1.2"/>
+<path d="M344.42 188.41 L344.42 187.17" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M339.42 188.41 L349.42 188.41" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M339.42 187.17 L349.42 187.17" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M344.42 187.79" fill="none" stroke="#132e43" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="344.42" cy="187.79" r="5" fill="#132e43" stroke="#f7fafb" stroke-width="1.2"/>
+<path d="M427.61 214.42 L427.61 212.57" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M422.61 214.42 L432.61 214.42" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M422.61 212.57 L432.61 212.57" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M427.61 213.49" fill="none" stroke="#132e43" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="427.61" cy="213.49" r="5" fill="#132e43" stroke="#f7fafb" stroke-width="1.2"/>
+<path d="M495.58 232.86 L495.58 230.63" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M490.58 232.86 L500.58 232.86" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M490.58 230.63 L500.58 230.63" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M495.58 231.74" fill="none" stroke="#132e43" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="495.58" cy="231.74" r="5" fill="#132e43" stroke="#f7fafb" stroke-width="1.2"/>
+<path d="M602.84 263.85 L602.84 260.27" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M597.84 263.85 L607.84 263.85" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M597.84 260.27 L607.84 260.27" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M602.84 262.06" fill="none" stroke="#132e43" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="602.84" cy="262.06" r="5" fill="#132e43" stroke="#f7fafb" stroke-width="1.2"/>
+<path d="M686.03 291.00 L686.03 285.64" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M681.03 291.00 L691.03 291.00" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M681.03 285.64 L691.03 285.64" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M686.03 288.32" fill="none" stroke="#132e43" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="686.03" cy="288.32" r="5" fill="#132e43" stroke="#f7fafb" stroke-width="1.2"/>
+<path d="M754.00 308.75 L754.00 301.91" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M749.00 308.75 L759.00 308.75" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M749.00 301.91 L759.00 301.91" fill="none" stroke="#132e43" stroke-width="2" stroke-linejoin="round"/>
+<path d="M754.00 305.33" fill="none" stroke="#132e43" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="754.00" cy="305.33" r="5" fill="#132e43" stroke="#f7fafb" stroke-width="1.2"/>
+</g>
+</svg>

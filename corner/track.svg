@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="382" viewBox="0 0 800 382" role="img" aria-labelledby="title desc">
+<title id="title">The moving center meets the wall</title><desc id="desc">Distance along the bisector versus wall cutback. The center initially stays close to its original position, then bends back and meets the wall at about 87.6 percent.</desc>
+<rect width="800" height="382" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="25" y="34" text-anchor="start" font-size="22" fill="#132e43" font-weight="700">Distance from the original corner</text>
+<text x="774" y="34" text-anchor="end" font-size="17" fill="#405b70" font-weight="400">In units of the sharp center distance</text>
+<path d="M76 308.0 L746 308.0" stroke="#d5dee4" stroke-width="1" />
+<text x="63" y="314.0" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">0.00</text>
+<text x="76.0" y="334" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0.00</text>
+<path d="M76 251.75 L746 251.75" stroke="#d5dee4" stroke-width="1" />
+<text x="63" y="257.75" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">0.25</text>
+<text x="243.5" y="334" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0.25</text>
+<path d="M76 195.5 L746 195.5" stroke="#d5dee4" stroke-width="1" />
+<text x="63" y="201.5" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">0.50</text>
+<text x="411.0" y="334" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0.50</text>
+<path d="M76 139.25 L746 139.25" stroke="#d5dee4" stroke-width="1" />
+<text x="63" y="145.25" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">0.75</text>
+<text x="578.5" y="334" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0.75</text>
+<path d="M76 83.0 L746 83.0" stroke="#d5dee4" stroke-width="1" />
+<text x="63" y="89.0" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">1.00</text>
+<text x="746.0" y="334" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">1.00</text>
+<text x="411" y="366" text-anchor="middle" font-size="18" fill="#132e43" font-weight="700">Wall cutback</text>
+<path d="M76 308 L746 83 V308 Z" fill="#e1e9ee"/>
+<path d="M76 308 L746 83" stroke="#405b70" stroke-width="2.5" stroke-dasharray="7 4"/>
+<polyline points="76.0,83.0 91.46,83.0 106.91,83.0 122.37,83.0 137.83,83.0 153.28,82.99 168.74,82.98 184.19,82.95 199.65,82.9 215.11,82.82 230.56,82.69 246.02,82.51 261.48,82.29 276.93,82.01 292.39,81.7 307.84,81.35 323.3,81.0 338.76,80.67 354.21,80.36 369.67,80.12 385.13,79.96 400.58,79.9 416.04,79.97 431.5,80.18 446.95,80.56 462.41,81.11 477.86,81.87 493.32,82.84 508.78,84.03 524.23,85.46 539.69,87.14 555.15,89.08 570.6,91.3 586.06,93.8 601.51,96.6 616.97,99.7 632.43,103.12 647.88,106.87 653.94,108.44 654.56,108.6 662.72,110.79" stroke="#006c68" stroke-width="3" fill="none"/>
+<circle cx="76.0" cy="83.0" r="3" fill="#006c68"/>
+<circle cx="91.46" cy="83.0" r="3" fill="#006c68"/>
+<circle cx="106.91" cy="83.0" r="3" fill="#006c68"/>
+<circle cx="122.37" cy="83.0" r="3" fill="#006c68"/>
+<circle cx="137.83" cy="83.0" r="3" fill="#006c68"/>
+<circle cx="153.28" cy="82.99" r="3" fill="#006c68"/>
+<circle cx="168.74" cy="82.98" r="3" fill="#006c68"/>
+<circle cx="184.19" cy="82.95" r="3" fill="#006c68"/>
+<circle cx="199.65" cy="82.9" r="3" fill="#006c68"/>
+<circle cx="215.11" cy="82.82" r="3" fill="#006c68"/>
+<circle cx="230.56" cy="82.69" r="3" fill="#006c68"/>
+<circle cx="246.02" cy="82.51" r="3" fill="#006c68"/>
+<circle cx="261.48" cy="82.29" r="3" fill="#006c68"/>
+<circle cx="276.93" cy="82.01" r="3" fill="#006c68"/>
+<circle cx="292.39" cy="81.7" r="3" fill="#006c68"/>
+<circle cx="307.84" cy="81.35" r="3" fill="#006c68"/>
+<circle cx="323.3" cy="81.0" r="3" fill="#006c68"/>
+<circle cx="338.76" cy="80.67" r="3" fill="#006c68"/>
+<circle cx="354.21" cy="80.36" r="3" fill="#006c68"/>
+<circle cx="369.67" cy="80.12" r="3" fill="#006c68"/>
+<circle cx="385.13" cy="79.96" r="3" fill="#006c68"/>
+<circle cx="400.58" cy="79.9" r="3" fill="#006c68"/>
+<circle cx="416.04" cy="79.97" r="3" fill="#006c68"/>
+<circle cx="431.5" cy="80.18" r="3" fill="#006c68"/>
+<circle cx="446.95" cy="80.56" r="3" fill="#006c68"/>
+<circle cx="462.41" cy="81.11" r="3" fill="#006c68"/>
+<circle cx="477.86" cy="81.87" r="3" fill="#006c68"/>
+<circle cx="493.32" cy="82.84" r="3" fill="#006c68"/>
+<circle cx="508.78" cy="84.03" r="3" fill="#006c68"/>
+<circle cx="524.23" cy="85.46" r="3" fill="#006c68"/>
+<circle cx="539.69" cy="87.14" r="3" fill="#006c68"/>
+<circle cx="555.15" cy="89.08" r="3" fill="#006c68"/>
+<circle cx="570.6" cy="91.3" r="3" fill="#006c68"/>
+<circle cx="586.06" cy="93.8" r="3" fill="#006c68"/>
+<circle cx="601.51" cy="96.6" r="3" fill="#006c68"/>
+<circle cx="616.97" cy="99.7" r="3" fill="#006c68"/>
+<circle cx="632.43" cy="103.12" r="3" fill="#006c68"/>
+<circle cx="647.88" cy="106.87" r="3" fill="#006c68"/>
+<circle cx="653.94" cy="108.44" r="3" fill="#006c68"/>
+<circle cx="654.56" cy="108.6" r="3" fill="#006c68"/>
+<circle cx="662.72" cy="110.79" r="3" fill="#006c68"/>
+<text x="90" y="69" text-anchor="start" font-size="18" fill="#006c68" font-weight="700">Eddy center</text>
+<text x="360" y="248" text-anchor="start" font-size="18" fill="#405b70" font-weight="700">Wall midpoint</text>
+<circle cx="663.01" cy="110.87" r="6.5" fill="#b54017"/>
+<path d="M663.01 122.87 L663.01 175" stroke="#b54017" stroke-width="2" />
+<text x="663.01" y="199" text-anchor="middle" font-size="18" fill="#b54017" font-weight="700">Loss at 0.876</text>
+</g></svg>

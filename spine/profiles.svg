@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="276" viewBox="0 0 800 276" role="img" aria-labelledby="title desc">
+<title id="title">The same two wide sections in different positions</title><desc id="desc">Profiles from head to dendrite. In A the central narrow section has length two thirds. In B it has length ten thirds. Both wide sections are one unit long.</desc>
+<rect width="800" height="276" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26" y="36" text-anchor="start" font-size="22" fill="#132e43" font-weight="700">Neck cross-sectional area</text>
+<text x="771" y="36" text-anchor="end" font-size="18" fill="#405b70" font-weight="400">Narrow 1  ·  Wide 4</text>
+<text x="29" y="108" text-anchor="start" font-size="22" fill="#132e43" font-weight="700">A</text>
+<rect x="106" y="109" width="163.33" height="12" fill="#405b70"/>
+<rect x="269.33" y="73" width="98.0" height="48" fill="#006c68"/>
+<rect x="367.33" y="109" width="65.33" height="12" fill="#405b70"/>
+<rect x="432.67" y="73" width="98.0" height="48" fill="#006c68"/>
+<rect x="530.67" y="109" width="163.33" height="12" fill="#405b70"/>
+<path d="M106 121 L106 127" stroke="#132e43" stroke-width="1.5" />
+<path d="M204 121 L204 127" stroke="#132e43" stroke-width="1.5" />
+<path d="M302 121 L302 127" stroke="#132e43" stroke-width="1.5" />
+<path d="M400 121 L400 127" stroke="#132e43" stroke-width="1.5" />
+<path d="M498 121 L498 127" stroke="#132e43" stroke-width="1.5" />
+<path d="M596 121 L596 127" stroke="#132e43" stroke-width="1.5" />
+<path d="M694 121 L694 127" stroke="#132e43" stroke-width="1.5" />
+<text x="29" y="207" text-anchor="start" font-size="22" fill="#132e43" font-weight="700">B</text>
+<rect x="106" y="208" width="32.67" height="12" fill="#405b70"/>
+<rect x="138.67" y="172" width="98.0" height="48" fill="#006c68"/>
+<rect x="236.67" y="208" width="326.67" height="12" fill="#405b70"/>
+<rect x="563.33" y="172" width="98.0" height="48" fill="#006c68"/>
+<rect x="661.33" y="208" width="32.67" height="12" fill="#405b70"/>
+<path d="M106 220 L106 226" stroke="#132e43" stroke-width="1.5" />
+<text x="106" y="246" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0</text>
+<path d="M204 220 L204 226" stroke="#132e43" stroke-width="1.5" />
+<text x="204" y="246" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">1</text>
+<path d="M302 220 L302 226" stroke="#132e43" stroke-width="1.5" />
+<text x="302" y="246" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">2</text>
+<path d="M400 220 L400 226" stroke="#132e43" stroke-width="1.5" />
+<text x="400" y="246" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">3</text>
+<path d="M498 220 L498 226" stroke="#132e43" stroke-width="1.5" />
+<text x="498" y="246" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">4</text>
+<path d="M596 220 L596 226" stroke="#132e43" stroke-width="1.5" />
+<text x="596" y="246" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">5</text>
+<path d="M694 220 L694 226" stroke="#132e43" stroke-width="1.5" />
+<text x="694" y="246" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">6</text>
+<text x="26" y="263" text-anchor="start" font-size="18" fill="#132e43" font-weight="700">Head</text>
+<text x="400" y="265" text-anchor="middle" font-size="17" fill="#405b70" font-weight="400">Distance along neck</text>
+<text x="773" y="263" text-anchor="end" font-size="18" fill="#132e43" font-weight="700">Dendrite</text>
+</g></svg>

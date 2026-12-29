@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="332" viewBox="0 0 800 332" role="img" aria-labelledby="title desc">
+<title id="title">Eight new interiors for each pair of ends</title><desc id="desc">The first four groups have means of 11.625, 6.25, 12.625 and 22.5. The mean over all 96 groups is 12.64.</desc>
+<rect width="800" height="332" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26" y="35" text-anchor="start" font-size="22" fill="#132e43" font-weight="700">Estimated trips per chain</text>
+<text x="774" y="35" text-anchor="end" font-size="18" fill="#405b70" font-weight="400">One dot per chain</text>
+<path d="M146 79 L146 285" stroke="#d5dee4" stroke-width="1" />
+<text x="146" y="311" text-anchor="middle" font-size="17" fill="#405b70" font-weight="400">0</text>
+<path d="M246 79 L246 285" stroke="#d5dee4" stroke-width="1" />
+<text x="246" y="311" text-anchor="middle" font-size="17" fill="#405b70" font-weight="400">5</text>
+<path d="M346 79 L346 285" stroke="#d5dee4" stroke-width="1" />
+<text x="346" y="311" text-anchor="middle" font-size="17" fill="#405b70" font-weight="400">10</text>
+<path d="M446 79 L446 285" stroke="#d5dee4" stroke-width="1" />
+<text x="446" y="311" text-anchor="middle" font-size="17" fill="#405b70" font-weight="400">15</text>
+<path d="M546 79 L546 285" stroke="#d5dee4" stroke-width="1" />
+<text x="546" y="311" text-anchor="middle" font-size="17" fill="#405b70" font-weight="400">20</text>
+<path d="M646 79 L646 285" stroke="#d5dee4" stroke-width="1" />
+<text x="646" y="311" text-anchor="middle" font-size="17" fill="#405b70" font-weight="400">25</text>
+<path d="M746 79 L746 285" stroke="#d5dee4" stroke-width="1" />
+<text x="746" y="311" text-anchor="middle" font-size="17" fill="#405b70" font-weight="400">30</text>
+<text x="26" y="114" text-anchor="start" font-size="18" fill="#132e43" font-weight="700">Ends 1</text>
+<path d="M146 108 L746 108" stroke="#d5dee4" stroke-width="1" />
+<circle cx="306" cy="108.0" r="6.6" fill="#006c68"/>
+<circle cx="346" cy="108.0" r="6.6" fill="#006c68"/>
+<circle cx="366" cy="100.5" r="6.6" fill="#006c68"/>
+<circle cx="366" cy="115.5" r="6.6" fill="#006c68"/>
+<circle cx="386" cy="108.0" r="6.6" fill="#006c68"/>
+<circle cx="406" cy="108.0" r="6.6" fill="#006c68"/>
+<circle cx="426" cy="100.5" r="6.6" fill="#006c68"/>
+<circle cx="426" cy="115.5" r="6.6" fill="#006c68"/>
+<text x="26" y="164" text-anchor="start" font-size="18" fill="#132e43" font-weight="700">Ends 2</text>
+<path d="M146 158 L746 158" stroke="#d5dee4" stroke-width="1" />
+<circle cx="206" cy="158.0" r="6.6" fill="#006c68"/>
+<circle cx="246" cy="150.5" r="6.6" fill="#006c68"/>
+<circle cx="246" cy="165.5" r="6.6" fill="#006c68"/>
+<circle cx="266" cy="150.5" r="6.6" fill="#006c68"/>
+<circle cx="266" cy="165.5" r="6.6" fill="#006c68"/>
+<circle cx="286" cy="158.0" r="6.6" fill="#006c68"/>
+<circle cx="306" cy="158.0" r="6.6" fill="#006c68"/>
+<circle cx="346" cy="158.0" r="6.6" fill="#006c68"/>
+<text x="26" y="214" text-anchor="start" font-size="18" fill="#132e43" font-weight="700">Ends 3</text>
+<path d="M146 208 L746 208" stroke="#d5dee4" stroke-width="1" />
+<circle cx="326" cy="208.0" r="6.6" fill="#006c68"/>
+<circle cx="366" cy="200.5" r="6.6" fill="#006c68"/>
+<circle cx="366" cy="215.5" r="6.6" fill="#006c68"/>
+<circle cx="386" cy="200.5" r="6.6" fill="#006c68"/>
+<circle cx="386" cy="215.5" r="6.6" fill="#006c68"/>
+<circle cx="426" cy="208.0" r="6.6" fill="#006c68"/>
+<circle cx="446" cy="208.0" r="6.6" fill="#006c68"/>
+<circle cx="486" cy="208.0" r="6.6" fill="#006c68"/>
+<text x="26" y="264" text-anchor="start" font-size="18" fill="#132e43" font-weight="700">Ends 4</text>
+<path d="M146 258 L746 258" stroke="#d5dee4" stroke-width="1" />
+<circle cx="466" cy="258.0" r="6.6" fill="#006c68"/>
+<circle cx="566" cy="258.0" r="6.6" fill="#006c68"/>
+<circle cx="586" cy="250.5" r="6.6" fill="#006c68"/>
+<circle cx="586" cy="265.5" r="6.6" fill="#006c68"/>
+<circle cx="606" cy="258.0" r="6.6" fill="#006c68"/>
+<circle cx="626" cy="258.0" r="6.6" fill="#006c68"/>
+<circle cx="646" cy="258.0" r="6.6" fill="#006c68"/>
+<circle cx="686" cy="258.0" r="6.6" fill="#006c68"/>
+<path d="M398.89 73 L398.89 284" stroke="#b54017" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="398.89" y="66" text-anchor="middle" font-size="18" fill="#b54017" font-weight="700">All 768 chains · mean 12.64</text>
+</g></svg>
